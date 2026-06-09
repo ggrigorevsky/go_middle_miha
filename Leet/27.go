@@ -1,3 +1,5 @@
+https://leetcode.com/problems/remove-element?envType=problem-list-v2&envId=array
+
 func removeElement(nums []int, val int) int {
 	k := 0
 	for i := 0; i < len(nums); i++ {
