@@ -1,4 +1,6 @@
-https://leetcode.com/problems/two-sum?envType=problem-list-v2&envId=array
+package leet
+
+//https://leetcode.com/problems/two-sum?envType=problem-list-v2&envId=array
 
 func twoSum(nums []int, target int) []int {
 	for i, value1 := range nums {

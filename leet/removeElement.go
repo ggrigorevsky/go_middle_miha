@@ -1,4 +1,6 @@
-https://leetcode.com/problems/remove-element?envType=problem-list-v2&envId=array
+package leet
+
+//https://leetcode.com/problems/remove-element?envType=problem-list-v2&envId=array
 
 func removeElement(nums []int, val int) int {
 	k := 0
@@ -10,3 +12,5 @@ func removeElement(nums []int, val int) int {
 	}
 	return k
 }
+
+// отлично

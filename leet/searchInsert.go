@@ -1,4 +1,6 @@
-https://leetcode.com/problems/search-insert-position?envType=problem-list-v2&envId=array
+package leet
+
+//https://leetcode.com/problems/search-insert-position?envType=problem-list-v2&envId=array
 
 func searchInsert(nums []int, target int) int {
 	left, right := 0, len(nums)-1
@@ -19,3 +21,5 @@ func searchInsert(nums []int, target int) int {
 	}
 	return left
 }
+
+// можно

@@ -13,6 +13,7 @@ func Clocks() {
 			hour12 = 12
 		}
 		fmt.Printf("%02d:00 = %s\n", hour, Plural(hour12, "час", "часа", "часов"))
+		fmt.Printf("%d:00 = %s\n", hour, Plural(hour12, "час", "часа", "часов"))
 	}
 }
 

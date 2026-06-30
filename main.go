@@ -1,9 +1,7 @@
 package main
 
-import (
-	"github.com/go_middle/lesson1"
-)
+import "github.com/go_middle_miha/lesson4"
 
 func main() {
-	lesson1.Task1()
+	lesson4.Race()
 }

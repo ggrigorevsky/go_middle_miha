@@ -8,6 +8,7 @@ func Task5() {
 
 type Data struct {
 	value int
+	title string
 }
 
 func ChangeStructPointer() {
